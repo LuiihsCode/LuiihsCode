@@ -46,9 +46,9 @@ Uso este perfil para registrar o que construo enquanto aprendo: projetos da facu
 
 | Projeto | O que é |
 |---|---|
-| [**Fichada**](https://github.com/LuiihsCode/Fichada) | Ficha LPO em HTML — projeto web da faculdade |
+| [**Fichada**](https://github.com/LuiihsCode/Fichada) | Ficha LPO em HTML — projeto web entretenimento|
 | [**CodigoSecreto**](https://github.com/LuiihsCode/CodigoSecreto) | Repositório de estudos e prática de código |
-| [**ficha-rpg**](https://github.com/LuiihsCode/ficha-rpg) | Ficha de RPG (Lost Paradise) — projeto pessoal |
+
 
 ### Atividade
 
